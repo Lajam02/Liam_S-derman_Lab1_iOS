@@ -2,14 +2,15 @@
 //  ContentView.swift
 //  Labb1
 //
-//  Created by Annie Putsén on 2026-01-30.
-//
+//  Created by Liam soderman on 2026-01-30.
+//  test
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
         VStack {
+            
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
